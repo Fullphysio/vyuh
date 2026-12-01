@@ -1,5 +1,4 @@
 name: flutter_sanity_portable_text
-resolution: workspace
 version: 2.3.0
 description: |
   Flutter renderer for the Sanity.io Portable Text format with support for 
